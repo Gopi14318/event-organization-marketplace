@@ -1,0 +1,79 @@
+/* Mothanni override chese unique wrapper */
+.user-portal-body-wrapper {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background-color: #f4f7f6 !important; /* Light grey background */
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 999999 !important; /* Deni paina ayina idi vasthundi */
+    overflow: hidden !important;
+}
+
+/* Auth Card - box la kanipisthundi */
+.user-auth-card-new {
+    background: #ffffff !important;
+    padding: 40px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15) !important;
+    width: 100% !important;
+    max-width: 400px !important;
+    display: flex !important;
+    flex-direction: column !important; /* Items vertical ga ravali */
+    gap: 15px !important;
+}
+
+/* Header/Title */
+.user-auth-card-new h2 {
+    color: #333 !important;
+    text-align: center !important;
+    margin-bottom: 20px !important;
+    font-family: 'Segoe UI', sans-serif !important;
+}
+
+/* Input Fields - okadani kinda okati neat ga */
+.user-auth-card-new input {
+    width: 100% !important;
+    padding: 12px 15px !important;
+    border: 1px solid #ddd !important;
+    border-radius: 8px !important;
+    font-size: 16px !important;
+    display: block !important; /* Force vertical block */
+    box-sizing: border-box !important;
+    margin-bottom: 5px !important;
+}
+
+/* Primary Button - Orange/Maroon color */
+.user-auth-card-new button.primary-action {
+    width: 100% !important;
+    padding: 14px !important;
+    background-color: #800020 !important; /* Deep Maroon */
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    font-size: 16px !important;
+    transition: 0.3s !important;
+}
+
+.user-auth-card-new button.primary-action:hover {
+    background-color: #600015 !important;
+}
+
+/* Text links */
+.user-auth-card-new p {
+    text-align: center !important;
+    font-size: 14px !important;
+    color: #666 !important;
+}
+
+.user-auth-card-new .toggle-link {
+    color: #007bff !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    text-decoration: underline !important;
+}
